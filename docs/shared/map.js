@@ -67,7 +67,8 @@
     C03: ['C03.cube', 'C03.sumcube', 'C03.trisq', 'C03.subst', 'C03.biquad', 'C03.theorem', 'C03.blank', 'C03.value'],
     C04: ['C04.parts', 'C04.equal', 'C04.addsub', 'C04.mul', 'C04.conj', 'C04.norm', 'C04.div', 'C04.ipow', 'C04.sqrtneg'],
     C05: ['C05.imag', 'C05.kind', 'C05.double', 'C05.range', 'C05.sumprod', 'C05.sym', 'C05.make', 'C05.conjroot'],
-    C06: ['C06.xint', 'C06.xpos', 'C06.xcond', 'C06.linepos', 'C06.lcond', 'C06.minmax', 'C06.interval', 'C06.apply']
+    C06: ['C06.xint', 'C06.xpos', 'C06.xcond', 'C06.linepos', 'C06.lcond', 'C06.minmax', 'C06.interval', 'C06.apply'],
+    C07: ['C07.cubic', 'C07.quartic', 'C07.cubk', 'C07.sys', 'C07.sys2', 'C07.apply']
   };
 
   /* [id, 제목, 주요 내용, 선수 단원, 옵션] — 배열의 순서가 권장 순서다. */
