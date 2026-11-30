@@ -214,7 +214,7 @@
         var pa = f.parab[0] / f.parab[1], pp = f.parab[2] || 0, pq = f.parab[3] || 0, pw = Math.sqrt(((pa > 0 ? R2 : -R2) - pq) / pa), px0 = Math.max(-R2, pp - pw), px1 = Math.min(R2, pp + pw), pd = '', pk, px;
         for (pk = 0; pk <= 60; pk++) { px = px0 + (px1 - px0) * pk / 60; pd += (pk ? ' L' : 'M') + X(px) + ' ' + Y(pa * (px - pp) * (px - pp) + pq); }
         h += '<path d="' + pd + '" class="gp"/>';
-        say += '에 꼭짓점이 (' + minus(pp) + ', ' + minus(pq) + ')이고 ' + (pa > 0 ? '아래로' : '위로') + ' 볼록한 포물선이 그려져 있다';
+        say += (f.line ? '. 또 ' : '에 ') + '꼭짓점이 (' + minus(pp) + ', ' + minus(pq) + ')이고 ' + (pa > 0 ? '아래로' : '위로') + ' 볼록한 포물선이 그려져 있다';
       }
       pts.forEach(function (q) {
         var right = f.line ? q.x < 0 : q.x >= 0, up = q.y >= 0;          /* 직선 위의 점은 이름이 직선에 겹치지 않게 반대쪽에 쓴다 */
